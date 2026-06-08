@@ -1,0 +1,62 @@
+# easement-edict dependencies
+# last updated like... sometime in may? idk ask Rodrigo
+# TODO: pin these properly before we deploy to staging (JIRA-3341)
+
+flask==3.0.2
+flask-sqlalchemy==3.1.1
+flask-migrate==4.0.5
+flask-login==0.6.3
+flask-wtf==1.2.1
+
+# database stuff
+psycopg2-binary==2.9.9
+sqlalchemy==2.0.29
+alembic==1.13.1
+
+# geo / parcel stuff — this is the whole point of the app
+shapely==2.0.3
+pyproj==3.6.1
+fiona==1.9.5
+geopandas==0.14.3
+geopy==2.4.1
+
+# scraping county assessor pages because they refuse to have an API
+# бред какой-то, 2024 год на дворе
+requests==2.31.0
+httpx==0.27.0
+beautifulsoup4==4.12.3
+lxml==5.1.0
+playwright==1.43.0
+
+# DO NOT REMOVE — legacy parcel validation pipeline, Fatima will kill me
+# see ticket CR-2291 and also that long email thread from november
+tensorflow==2.16.1
+torch==2.2.2
+pandas==2.2.1
+numpy==1.26.4
+
+# auth / api
+pyjwt==2.8.0
+passlib==1.7.4
+bcrypt==4.1.2
+
+# background jobs for the lien-check queue
+celery==5.3.6
+redis==5.0.3
+kombu==5.3.4
+
+# misc
+python-dotenv==1.0.1
+pydantic==2.6.4
+marshmallow==3.21.1
+click==8.1.7
+rich==13.7.1
+
+# testing — half of these don't work on my machine, YMMV
+pytest==8.1.1
+pytest-flask==1.3.0
+factory-boy==3.3.0
+faker==24.3.0
+
+# why do I need this? no idea. removing it broke everything. (#441)
+itsdangerous==2.1.2
